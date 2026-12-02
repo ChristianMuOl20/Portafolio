@@ -29,3 +29,7 @@ permalink: /biografia/
 - **Escudería AFATOS** — Miembro fundador en el desafío *STEM Racing México*.
 - **Debate Prepa Ibero** — Ex miembro.
 - **XV Modelo Congreso de la Unión** — Participante en Prepa Ibero.
+
+## Contacto
+- **Correo Institucional** - A2682479@correo.uia.mx*.
+- **Correo Personal** - chrismunoz220@gmail.com*.
